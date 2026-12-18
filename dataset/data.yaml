@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Chicken', 'Dog', 'Person', 'Snake']
+
+roboflow:
+  workspace: jannie-ugay
+  project: intruder-detection-real-iaas9
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/jannie-ugay/intruder-detection-real-iaas9/1

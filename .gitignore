@@ -1,0 +1,14 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Large dataset archive & raw image splits (exceeds GitHub limits / hosted on Roboflow)
+Intruder Detection Real.v1i.yolov8.zip
+*.zip
+!motion-security-camera.zip
+dataset/train/
+dataset/valid/
+dataset/test/
